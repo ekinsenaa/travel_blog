@@ -13,4 +13,4 @@ Drive Klasörü: https://drive.google.com/drive/folders/1_-A6mxV-j2rLT1CbZPlaIBD
 | 3 | Resimler eklendi, metinler düzenlendi, css geliştirildi, puanlandırmalar yapıldı| Drive Link(https://drive.google.com/file/d/1PSReRDLRgSzoCmbTnUd0ux0CRySACUqD/view?usp=share_link) |
 | 4 | CSS cilası: okunabilirlik, kart hareketi, puan renkleri, mobil uyum | https://drive.google.com/file/d/14cEkZr5aJX3zmqT6ao92SwZj1bJVTcPb/view?usp=share_link |
 | 5 | JavaScript'e giriş, şehir ekleme formunun hazırlanması.| https://drive.google.com/file/d/1CjSGi0YJgVTgL91poz45d4NqDepEG5PZ/view?usp=share_link |
-| 6 | JavaScript: şehirleri diziye ekleme, tabloyu JS ile oluşturma, localStorage | Video  |
+| 6 | JavaScript: şehirleri diziye ekleme, tabloyu JS ile oluşturma, localStorage | https://drive.google.com/file/d/1blAbL4d7V3wGRFhbCxM4QzvUVV0_N-ya/view?usp=share_link  |
