@@ -1,8 +1,11 @@
 /* ---------- Renkler ve temel ayarlar ---------- */
+
+/* Tüm öğelerde kenarlık ve iç boşluk genişliğe dahil edilir */
 * {
     box-sizing: border-box;
 }
 
+/* Sitede kullanılan renkler ve şerit genişliği (değişkenler) */
 :root {
     --krem: #FFF8CA;
     --bordo: #6B0B0C;
@@ -11,6 +14,7 @@
     --serit: 28px;
 }
 
+/* Sayfa yazı tipi, rengi ve arka planı */
 body {
     font-family: "Nunito", "Segoe UI", Arial, sans-serif;
     font-size: 1.05rem;
@@ -28,35 +32,42 @@ body {
     );
 }
 
+/* Başlıklar ve site adı için ortak yazı tipi ve renk */
 h1, h2, h3, .site-adi {
     font-family: "Fredoka", "Nunito", Arial, sans-serif;
     color: var(--bordo);
     line-height: 1.2;
 }
 
+/* Başlık boyutları */
 h1 { font-size: 2.4rem; margin-top: 0; }
 h2 { font-size: 1.6rem; }
 h3 { font-size: 1.2rem; }
 
+/* Okunabilirlik için satır uzunluğunu sınırla */
 p, li {
     max-width: 65ch;
 }
 
+/* Bağlantıların normal görünümü */
 a {
     color: var(--bordo);
     font-weight: bold;
 }
 
+/* Bağlantının üstüne gelince renkler ters döner */
 a:hover {
     background-color: var(--bordo);
     color: var(--krem);
 }
 
+/* Klavyeyle seçilen bağlantıya çerçeve çiz (erişilebilirlik) */
 a:focus {
     outline: 3px solid var(--bordo);
     outline-offset: 2px;
 }
 
+/* Görseller kutusuna sığar, köşeleri yuvarlak ve çerçeveli olur */
 img {
     max-width: 100%;
     height: auto;
@@ -65,6 +76,8 @@ img {
 }
 
 /* ---------- Üst bölüm ve menü ---------- */
+
+/* Üst bölüm: site adı solda, menü sağda */
 header {
     display: flex;
     align-items: center;
@@ -76,6 +89,7 @@ header {
     border-bottom: 4px solid var(--kahve);
 }
 
+/* Site adı (logo yazısı) */
 .site-adi {
     font-size: 1.8rem;
     font-weight: 600;
@@ -83,11 +97,13 @@ header {
     text-decoration: none;
 }
 
+/* Site adının üstüne gelince sadece rengi değişir */
 .site-adi:hover {
     background-color: transparent;
     color: var(--mavi);
 }
 
+/* Menü listesi yan yana dizilir, madde işaretleri kalkar */
 nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -97,6 +113,7 @@ nav ul {
     list-style: none;
 }
 
+/* Menü bağlantıları hap şeklinde düğmeler */
 nav a {
     display: block;
     padding: 6px 16px;
@@ -105,17 +122,21 @@ nav a {
     text-decoration: none;
 }
 
+/* Üstüne gelinen veya açık olan sayfanın menü rengi */
 nav a:hover,
 nav a.aktif {
     background-color: var(--mavi);
     color: var(--kahve);
 }
 
+/* Menüde odak çerçevesi koyu zeminde görünsün diye krem */
 nav a:focus {
     outline-color: var(--krem);
 }
 
 /* ---------- Ana içerik (çizgilerin üstünde düz bir kutu) ---------- */
+
+/* İçerik kutusu: ortalanmış, çerçeveli, gölgeli */
 main {
     max-width: 960px;
     margin: 32px auto;
@@ -126,22 +147,27 @@ main {
     box-shadow: 8px 8px 0 var(--bordo);
 }
 
+/* Bölümler arası boşluk */
 section {
     margin-bottom: 32px;
 }
 
 /* ---------- Kartlar (ana sayfa) ---------- */
+
+/* Kartları yan yana diz, sığmazsa alt satıra geçir */
 #son-eklenenler {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
+/* Bölüm başlığı tüm satırı kaplar */
 #son-eklenenler h2 {
     flex-basis: 100%;
     margin-bottom: 0;
 }
 
+/* Tek bir kart */
 .kart {
     flex: 1 1 240px;
     padding: 14px;
@@ -151,12 +177,14 @@ section {
     transition: transform 0.2s;
 }
 
+/* Kart görseli sabit yükseklikte, kırpılarak sığdırılır */
 .kart img {
     width: 100%;
     height: 180px;
     object-fit: cover;
 }
 
+/* Kart başlığı ve metin boşlukları */
 .kart h3 {
     margin: 12px 0 0;
 }
@@ -165,36 +193,45 @@ section {
     margin: 4px 0;
 }
 
+/* Üstüne gelince kart hafif yukarı kalkar */
 .kart:hover {
     transform: translateY(-4px);
 }
 
+/* Yıldız puanı yazısı */
 .puan {
     color: var(--bordo);
     letter-spacing: 2px;
 }
 
 /* ---------- Yazı sayfası ---------- */
+
+/* Yazı içindeki görseller tam genişlikte, blok olarak */
 article img {
     display: block;
     width: 100%;
     margin: 20px 0;
 }
 
+/* Yazı içi alt başlıkların üst boşluğu */
 article h2 {
     margin-top: 32px;
 }
 
 /* ---------- Tablo ---------- */
+
+/* Dar ekranda tablo yana kaydırılabilir */
 .tablo-kutu {
     overflow-x: auto;
 }
 
+/* Tablo tam genişlikte, hücre çizgileri birleşik */
 table {
     width: 100%;
     border-collapse: collapse;
 }
 
+/* Tablo başlığı (caption) */
 caption {
     text-align: left;
     font-family: "Fredoka", Arial, sans-serif;
@@ -203,22 +240,27 @@ caption {
     margin-bottom: 8px;
 }
 
+/* Hücrelerin iç boşluğu ve alt çizgisi */
 th, td {
     padding: 10px 12px;
     text-align: left;
     border-bottom: 1px solid var(--kahve);
 }
 
+/* Sütun başlıkları bordo zeminde */
 th {
     background-color: var(--bordo);
     color: var(--krem);
 }
 
+/* Çift sıradaki satırlar mavi (okumayı kolaylaştırır) */
 tbody tr:nth-child(even) {
     background-color: var(--mavi);
 }
 
 /* ---------- Form (ileride "Yer ekle" için) ---------- */
+
+/* Form alanlarının ortak görünümü */
 input, select, textarea {
     width: 100%;
     max-width: 400px;
@@ -229,14 +271,17 @@ input, select, textarea {
     font: inherit;
 }
 
+/* Seçim kutuları ve radyo düğmeleri tam genişlik almasın */
 input[type="radio"], input[type="checkbox"] {
     width: auto;
 }
 
+/* Form alanı seçilince çerçeve göster */
 input:focus, select:focus, textarea:focus {
     outline: 3px solid var(--bordo);
 }
 
+/* Gönder düğmesi */
 button {
     padding: 10px 24px;
     border: 2px solid var(--kahve);
@@ -248,12 +293,15 @@ button {
     cursor: pointer;
 }
 
+/* Düğmenin üstüne gelince renkler değişir */
 button:hover {
     background-color: var(--mavi);
     color: var(--kahve);
 }
 
 /* ---------- Alt bölüm ---------- */
+
+/* Sayfa altlığı: koyu zeminde ortalanmış küçük yazı */
 footer {
     text-align: center;
     font-size: 0.9rem;
@@ -262,42 +310,53 @@ footer {
     color: var(--krem);
 }
 
+/* Altlık paragrafı ortalansın */
 footer p {
     margin: 0 auto;
 }
 
 /* ---------- JavaScript'te kullanacağımız sınıflar ---------- */
+
+/* Öğeyi gizler */
 .gizli {
     display: none;
 }
 
+/* Hatalı alanı kırmızımsı gösterir */
 .hata {
     border-color: var(--bordo);
     background-color: #FBE3E3;
 }
 
+/* Bilgi / hata mesajı yazısı */
 #mesaj {
     font-weight: bold;
     color: var(--bordo);
 }
 
 /* ---------- Telefon görünümü ---------- */
+
+/* Ekran 600px ve altındaysa düzen küçültülür */
 @media (max-width: 600px) {
+    /* Pijama şeritleri daha dar */
     :root {
         --serit: 16px;
     }
 
+    /* Üst bölüm alt alta dizilir */
     header {
         flex-direction: column;
         align-items: flex-start;
         padding: 12px 16px;
     }
 
+    /* Ana kutunun boşlukları ve gölgesi küçülür */
     main {
         margin: 16px 12px;
         padding: 20px;
         box-shadow: 5px 5px 0 var(--bordo);
     }
 
+    /* Ana başlık biraz küçülür */
     h1 { font-size: 1.9rem; }
 }
