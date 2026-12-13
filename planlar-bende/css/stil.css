@@ -299,6 +299,12 @@ button:hover {
     color: var(--kahve);
 }
 
+td button {
+    padding: 4px 12px;
+    font-size: 0.9rem;
+    margin: 2px 4px 2px 0;
+}
+
 /* ---------- Alt bölüm ---------- */
 
 /* Sayfa altlığı: koyu zeminde ortalanmış küçük yazı */
