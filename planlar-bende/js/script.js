@@ -7,6 +7,7 @@ const mesaj = document.querySelector("#mesaj");
 const kaydet = document.querySelector("#kaydet");
 const vazgec = document.querySelector("#vazgec");
 const kayitlar = document.querySelector("#kayitlar");
+const ara = document.querySelector("#ara");
 
 // Sayfa açılırken localStorage'daki kayıtları oku
 let sehirler = [];
@@ -21,6 +22,20 @@ let duzenlenen = -1;
 // 4 puanı ★★★★☆ olarak yazar
 function yildiz(sayi) {
     return "★".repeat(sayi) + "☆".repeat(5 - sayi);
+}
+
+// Arama kutusuna yazılana uymayan satırları gizler
+function filtrele() {
+    const aranan = ara.value.toLocaleLowerCase("tr");
+    const satirlar = document.querySelectorAll("tbody tr");
+    for (let i = 0; i < satirlar.length; i++) {
+        const metin = satirlar[i].textContent.toLocaleLowerCase("tr");
+        if (metin.includes(aranan)) {
+            satirlar[i].classList.remove("gizli");
+        } else {
+            satirlar[i].classList.add("gizli");
+        }
+    }
 }
 
 // Diziyi localStorage'a yazar ve tabloyu yeniden çizer
@@ -94,9 +109,12 @@ function tabloyuCiz() {
         satir.appendChild(islem);
         kayitlar.appendChild(satir);
     }
+    filtrele();
 }
 
 tabloyuCiz();
+
+ara.addEventListener("input", filtrele);
 
 kaydet.addEventListener("click", function () {
     if (sehirAdi.value === "") {

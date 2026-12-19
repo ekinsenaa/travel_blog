@@ -6,6 +6,8 @@
     <title>İpuçları - Planlar Bende</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/stil.css">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <script src="js/ipuclari.js" defer></script>
 </head>
 <body>
     <header>
@@ -22,37 +24,40 @@
     </header>
     <main>
         <h1>İpuçları</h1>
-        <section id="paket-listesi">
-            <h2>Bavula mutlaka koy</h2>
+        <p>Gezilerimden aklımda kalan, bir sonraki yolculukta işinize yarayabilecek notlar.</p>
+
+        <section id="konaklama">
+            <h2>Konaklamayı uygun ayarlamak</h2>
+            <p>Konaklama, bir seyahatin en büyük harcama kalemlerinden biri. Benim işe yarayan yöntemim şu: Google Maps'te gideceğim yerin çevresindeki otelleri araştırıyorum, beğendiklerimin iletişim numarasını not alıyorum ve doğrudan arıyorum. Rezervasyon sitelerindeki fiyatı söyleyip otelden daha iyi bir fiyat ya da kahvaltı gibi bir ekstra istemek çoğu zaman mantıklı oluyor. Her zaman sonuç vermiyor ama aramanın hiçbir maliyeti yok. Kibar olmak ve tarihleri net söylemek işi kolaylaştırıyor.</p>
+            <p>Bunun yanında dikkat ettiğim üç şey var:</p>
+            <ol>
+                <li><strong>Tarihlerde esnek olun.</strong> Hafta içi ve sezon dışı tarihler genelde daha uygun. Bayramlarda ve hafta sonlarında fiyatlar çok yükselebiliyor, bir iki gün kaydırmak fark yaratıyor.</li>
+                <li><strong>Konum ve ulaşımı birlikte düşünün.</strong> Tam merkezdeki otel pahalı olabilir. Merkeze biraz uzak ama toplu taşımaya yakın bir yer hem uygun fiyatlı hem rahat olabilir. Ulaşıma harcayacağınız zamanı da hesaba katın.</li>
+                <li><strong>İptal koşulunu ve güncel yorumları kontrol edin.</strong> Ücretsiz iptal seçeneği plan değişirse sizi kurtarır. Yorumlarda da yalnızca son birkaç ayı okuyun, çünkü oteller zamanla değişiyor.</li>
+            </ol>
+        </section>
+
+        <section id="sehrin-tadi">
+            <h2>Şehrin tadına varmak</h2>
+            <p>Gezerken mümkün olduğunca çok yer görmek istiyorum, ama listeyi bitirme telaşına düşmemeye çalışıyorum. Şehri asıl anlatan şeyler çoğu zaman listede olmuyor.</p>
             <ul>
-                <li>Powerbank</li>
-                <li>Rahat ayakkabı</li>
-                <li>Kimlik ve rezervasyon çıktıları</li>
+                <li><strong>Görmek istediğiniz yerleri planlayın, ama arada boşluk bırakın.</strong> Günde birkaç ana durak yeterli. Gerisini şehre bırakın.</li>
+                <li><strong>Hedefsiz sokaklarda dolaşın.</strong> Haritaya bakmadan bir sokağa girmek, bir kafede oturup insanları izlemek en güzel keşifleri getiriyor.</li>
+                <li><strong>Fotoğrafları anı için çekin.</strong> Sosyal medyada paylaşmak için değil, yıllar sonra bakıp o günü hatırlamak için çekin. Telefonu cebe koyup anın içinde kalmak da bir tercih.</li>
             </ul>
         </section>
-        <section id="butce">
-            <h2>Günlük bütçe</h2>
-            <div class="tablo-kutu">
-                <table>
-                    <caption>Örnek günlük harcama</caption>
-                    <thead>
-                        <tr>
-                            <th>Kalem</th>
-                            <th>Tutar</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Ulaşım</td>
-                            <td>000 TL</td>
-                        </tr>
-                        <tr>
-                            <td>Yemek</td>
-                            <td>000 TL</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+
+        <section id="paket-listesi">
+            <h2>Bavula mutlaka koy</h2>
+            <p>Hazırladıklarını işaretle, işaretlerin sayfayı kapatsan da kalır.</p>
+            <ul class="kontrol-listesi">
+                <li><input type="checkbox" id="bavul-powerbank"><label for="bavul-powerbank">Powerbank</label></li>
+                <li><input type="checkbox" id="bavul-ayakkabi"><label for="bavul-ayakkabi">Rahat ayakkabı</label></li>
+                <li><input type="checkbox" id="bavul-kimlik"><label for="bavul-kimlik">Kimlik ve rezervasyon çıktıları</label></li>
+                <li><input type="checkbox" id="bavul-sarj"><label for="bavul-sarj">Şarj aleti ve kablolar</label></li>
+                <li><input type="checkbox" id="bavul-ilac"><label for="bavul-ilac">Kişisel ilaçlar</label></li>
+                <li><input type="checkbox" id="bavul-yagmurluk"><label for="bavul-yagmurluk">Yağmurluk ya da şemsiye</label></li>
+            </ul>
         </section>
     </main>
     <footer>
