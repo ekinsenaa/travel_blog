@@ -15,3 +15,4 @@ Drive Klasörü: https://drive.google.com/drive/folders/1_-A6mxV-j2rLT1CbZPlaIBD
 | 5 | JavaScript'e giriş, şehir ekleme formunun hazırlanması.| https://drive.google.com/file/d/1CjSGi0YJgVTgL91poz45d4NqDepEG5PZ/view?usp=share_link |
 | 6 | JavaScript: şehirleri diziye ekleme, tabloyu JS ile oluşturma, localStorage | https://drive.google.com/file/d/1blAbL4d7V3wGRFhbCxM4QzvUVV0_N-ya/view?usp=share_link  |
 | 7 | JavaScript: kayıtları güncelleme ve silme, localStorage ile kalıcı veri | https://drive.google.com/file/d/18XPbnuJUftp7NPEa_73k4aCvNrbe_JRB/view?usp=share_link  |
+| 8 | Rotalar sayfası güncellendi, kartlar ve şehir metinleri yazıldı. | Video  |
